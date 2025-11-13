@@ -132,7 +132,7 @@ export const DriverNewCarpool = () => {
             <form onSubmit = {handleCreateRide} className = "modal__form">
                 <div className = "modal__heading">
                     <h3 className = "modal__title">Create New Ride</h3>
-                    <span className = "modal__icon-cancel" onClick = { () => setCreateRideModal( (bool) => !bool ) }><SquareX /></span>
+                    {/* <span className = "modal__icon-cancel" onClick = { () => setCreateRideModal( (bool) => !bool ) }><SquareX /></span> */}
                 </div>
                 <div className = "modal__details">
                     <div className = "modal__title-details">
@@ -226,7 +226,7 @@ export const DriverNewCarpool = () => {
                     </div>
                     </div>
                     <div className = "modal__btn-box">
-                        <button type = "button" className = "modal__btn-cancel">Cancel</button>
+                        {/* <button type = "button" className = "modal__btn-cancel">Cancel</button> */}
                         <button type = "submit" className = "modal__btn-ride">Create Ride</button>
                     </div>
                 </div>

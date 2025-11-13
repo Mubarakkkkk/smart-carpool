@@ -32,21 +32,21 @@ export const DriverDashboard = () => {
         <div className = "home__qa">
             <h3 className = "home__heading-primary">Quick Actions</h3>
             <div className = "home__qa-box">
-                <Link to = "/home/carpool" className = "home__qa-link">
+                <Link to = "/driver-home/driver-carpool" className = "home__qa-link">
                     <div className = "home__qa-item home__qa-item--1">
                         <Car className = "home__qa-icon" />
                         <h5 className = "home__qa-h5">Create a New Carpool</h5>
                         <p className = "home__p">Create a carpool ride</p>
                     </div>
                 </Link>
-                <Link to = "/home/shuttle" className = "home__qa-link">
+                <Link to = "/driver-home/driver-shuttle" className = "home__qa-link">
                     <div className = "home__qa-item home__qa-item--2">
                         <Bus className = "home__qa-icon" />
                         <h5 className = "home__qa-h5">Create a New Shuttle Service</h5>
                         <p className = "home__p">Book campus shuttle route</p>
                     </div>
                 </Link>
-                <Link to = "/home/booking" className = "home__qa-link">
+                <Link to = "/driver-home/driver-booking" className = "home__qa-link">
                     <div className = "home__qa-item home__qa-item--2">
                         <BookAlert className = "home__qa-icon" />
                         <h5 className = "home__qa-h5">All Booking</h5>
